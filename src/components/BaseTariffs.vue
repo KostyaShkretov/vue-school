@@ -19,7 +19,7 @@
         </li>
       </ul>
       <div>
-        <button :class="{ active: tariff.isActive }" @click.stop="$emit('click', tariff)">{{ tariff.status }}</button>
+        <button :class="{ active: tariff.isActive }" @click.stop="$emit('select', tariff)">{{ tariff.status }}</button>
       </div>
     </article>
   </div>
